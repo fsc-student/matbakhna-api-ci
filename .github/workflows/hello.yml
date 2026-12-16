@@ -3,10 +3,14 @@ on:
   push:
   workflow_dispatch:
 jobs:
-  hello:
+  info:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - run: echo "مرحبا من GitHub Actions"
-      - run: ls -la
       - run: node --version
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: ls -la

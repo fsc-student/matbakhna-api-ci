@@ -16,4 +16,4 @@ jobs:
       - uses: actions/checkout@v7
       - run: ls -la
       - run: npm ci
-      - run: npm rnu build
+      - run: npm run build
